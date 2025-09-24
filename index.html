@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posts Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📌 Posts Manager</h1>
+
+      <!-- Post Form -->
+      <form id="postForm" class="card">
+        <h2>Create New Post</h2>
+        <input type="text" id="title" placeholder="Enter title..." required />
+        <textarea
+          id="body"
+          placeholder="Enter post content..."
+          required
+        ></textarea>
+        <button type="submit">➕ Create Post</button>
+      </form>
+
+      <!-- Loading Spinner -->
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Loading posts...</p>
+      </div>
+
+      <!-- Posts Section -->
+      <h2>All Posts</h2>
+      <ul id="posts" class="posts-list">
+        <!-- Posts will be dynamically inserted here -->
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
